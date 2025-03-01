@@ -1,7 +1,3 @@
-Below is an example of how you can structure your Wiki in a GitHub Wiki format using Markdown. You can create separate pages (as individual Markdown files) in your repository’s Wiki. For example, you might create the following pages:
-
-Home.md
-
 # Stock_Price_Forecasting_System Wiki
 
 Welcome to the **Stock_Price_Forecasting_System** Wiki! This project provides two major components:
