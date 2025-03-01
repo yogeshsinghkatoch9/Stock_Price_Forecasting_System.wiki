@@ -231,14 +231,3 @@ git push origin feature/YourFeature
 Provide a clear description of your changes and the problem they solve.
 
 Thank you for helping improve this project!
-
----
-
-### License.md
-
-```markdown
-# License
-
-This project is licensed under the MIT License. See the [LICENSE](../LICENSE) file for details.
-
-You can now add these Markdown files as separate pages to your GitHub Wiki. The links in the Home.md file allow easy navigation between the different sections. This structure keeps your documentation organized and user-friendly.
